@@ -16,6 +16,9 @@ The Cloudflare dashboard shows the deployed Step 02 Worker and its `NOTES` KV bi
 
 ### ChatGPT
 
+
+[![ChatGPT_mcp_connected screenshot](./src/data/chatgpt_mcp_connected.jpg)](./src/data/chatgpt_mcp_connected.jpg)
+
 [![ChatGPT screenshot 00](./src/data/chatgpt_00.jpg)](./src/data/chatgpt_00.jpg)
 
 [![ChatGPT screenshot 01](./src/data/chatgpt_01.jpg)](./src/data/chatgpt_01.jpg)
@@ -27,6 +30,9 @@ The Cloudflare dashboard shows the deployed Step 02 Worker and its `NOTES` KV bi
 [![ChatGPT screenshot 04](./src/data/chatgpt_04.jpg)](./src/data/chatgpt_04.jpg)
 
 ### Claude
+
+
+[![Claude screenshot 00](./src/data/claude_mcp_connected.jpg)](./src/data/claude_mcp_connected.jpg)
 
 [![Claude screenshot 00](./src/data/claude_00.jpg)](./src/data/claude_00.jpg)
 

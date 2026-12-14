@@ -16,5 +16,6 @@ coverage/
 .env.*
 !.env.example
 
+
 # OS and editor clutter
 .DS_Store

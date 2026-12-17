@@ -1,0 +1,5 @@
+BETTER_AUTH_SECRET=replace-with-at-least-32-random-characters
+BETTER_AUTH_URL=http://localhost:5173/api/auth
+MCP_RESOURCE_URL=http://localhost:5173/mcp
+DATABASE_URL=postgresql://replace-me:replace-me@ep-example.neon.tech/neondb?sslmode=require
+TEST_DATABASE_URL=postgresql://replace-me:replace-me@ep-test-example.neon.tech/neondb?sslmode=require
